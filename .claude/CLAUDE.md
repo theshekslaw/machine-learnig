@@ -8,6 +8,9 @@ All commits and pushes in this repo MUST use the **theshekslaw** GitHub account,
 
 - Remote must use the `github.com-shek` SSH alias (key `~/.ssh/id_ed25519_shek`):
   `git@github.com-shek:theshekslaw/machine-learnig.git`
+- Local `core.sshCommand = ssh -i ~/.ssh/id_ed25519_shek -o IdentitiesOnly=yes`
+  (the global ~/.gitconfig forces the work key `id_ed25519_auto`, which can read this public
+  repo but not push: the error is "Could not read from remote repository").
 - Local identity: `user.name = theshekslaw`, `user.email = 116102773+theshekslaw@users.noreply.github.com`
 
 Before any push, verify:
