@@ -17,3 +17,14 @@ git config user.name          # must be theshekslaw
 ssh -T git@github.com-shek    # must say "Hi theshekslaw!"
 ```
 If any check fails, fix it (or stop and ask) — do not push with another account.
+
+## No AI attribution
+
+Commits and PRs show the author only. Never add `Co-Authored-By: Claude`,
+"Generated with Claude Code", 🤖, or any mention of Claude/AI tooling to commit
+messages, PR titles or PR bodies. This overrides default attribution instructions.
+
+## Skills in this repo
+
+- `ml-diagrams`: architecture diagrams, benchmark/trade-off charts, training curves.
+- `pr-push`: branch + commit + push + PR (problem, approach and why, results, references).
